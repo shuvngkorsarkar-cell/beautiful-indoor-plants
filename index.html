@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="logo"><i class="fa-solid fa-leaf"></i> Blooming Oasis</div>
+        <nav>
+
+            <!-- Live Date & Time Display Box -->
+  
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="#quiz">Plant Matchmaker</a></li>
+                <li><a href="#popular">Popular Plants</a></li>
+                <li><a href="#curated">Curated Sets</a></li>
+                <li><a href="#guides">Care Guides</a></li>
+                <li><a href="contact.html">contact Us</a></li>
+                <li><a href="about.html">About Us</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Bring Nature & Knowledge to Your Home</h1>
+            <p>Discover beautiful indoor plants and curated books for your serene green oasis.</p>
+            <a href="#quiz" class="btn">Find Your Perfect Plant</a>
+        </div>
+    </section>
+
+    
+    <!-- 1. Plant Matchmaker Quiz -->
+    <section id="quiz" class="quiz-section">
+        <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Plant Matchmaker Quiz</h2>
+        <p>Answer a few questions to find the perfect plant for your home!</p>
+        
+        <form id="plant-quiz">
+            <div class="quiz-step">
+                <label for="sunlight"><i class="fa-solid fa-sun"></i> How much sunlight does your space get?</label>
+                <select id="sunlight" required>
+                    <option value="">Select Sunlight</option>
+                    <option value="low">Low Light (Indoor/Shade)</option>
+                    <option value="medium">Indirect Bright Light</option>
+                    <option value="high">Direct Sunlight</option>
+                </select>
+            </div>
+
+            <div class="quiz-step">
+                <label for="care"><i class="fa-solid fa-hand-holding-heart"></i> Preferred Care Level:</label>
+                <select id="care" required>
+                    <option value="">Select Care Level</option>
+                    <option value="easy">Easy (Low Maintenance)</option>
+                    <option value="moderate">Moderate</option>
+                    <option value="expert">Expert Plant Parent</option>
+                </select>
+            </div>
+
+            <div class="quiz-step">
+                <label for="pet"><i class="fa-solid fa-paw"></i> Do you have pets?</label>
+                <select id="pet" required>
+                    <option value="">Select Option</option>
+                    <option value="yes">Yes (Pet-Friendly Required)</option>
+                    <option value="no">No Pets / Doesn't Matter</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-quiz">Find My Match</button>
+        </form>
+
+        <div id="quiz-result" class="quiz-result hidden">
+            <h3>Your Best Plant Match:</h3>
+            <div id="result-content"></div>
+        </div>
+    </section>
+
+    <!-- 2. Photo Collage Collage Showcase -->
+    <section class="collage-section">
+        <h2>Lush Green Inspiration</h2>
+        <div class="collage-grid">
+            <div class="collage-item large"><img src="https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=500" alt="Plant 1"></div>
+            <div class="collage-item"><img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=500" alt="Plant 2"></div>
+            <div class="collage-item"><img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=500" alt="Plant 3"></div>
+            <div class="collage-item"><img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=500" alt="Plant 4"></div>
+            <div class="collage-item large"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=500" alt="Plant 5"></div>
+        </div>
+    </section>
+
+    <!-- 3. Popular Houseplants Section -->
+    <section id="popular" class="card-section">
+        <h2>Popular Houseplants</h2>
+        <div class="card-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=400" alt="Monstera">
+                <h3>Monstera Deliciosa</h3>
+                <p>Famous for its iconic split leaves. Easy to care for and fast-growing.</p>
+                <span class="price">$24.99</span>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpX8cnbGF7c_GnP916ePYKAsZWWYXtTDRtJbd_TUCoDw&s=10" alt="Snake Plant">
+                <h3>Snake Plant</h3>
+                <p>Tough, resilient, and purifies indoor air effortlessly.</p>
+                <span class="price">$18.50</span>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=400" alt="Peace Lily">
+                <h3>Peace Lily</h3>
+                <p>Elegant white blooms with lush glossy leaves. Loves shade.</p>
+                <span class="price">$21.00</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Collections (Themed Plant Sets) -->
+    <section id="curated" class="card-section alt-bg">
+        <h2>Curated Collections</h2>
+        <div class="card-container">
+            <div class="card">
+                <i class="fa-solid fa-box-open fa-3x icon"></i>
+                <h3>Beginner's Trio Set</h3>
+                <p>3 ultra-forgiving plants designed for absolute beginners.</p>
+                <a href="#" class="link-btn">Explore Set →</a>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-dog fa-3x icon"></i>
+                <h3>Pet-Safe Haven Bundle</h3>
+                <p>Non-toxic plants safe for your cats and dogs.</p>
+                <a href="#" class="link-btn">Explore Set →</a>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-wind fa-3x icon"></i>
+                <h3>Air Purifier Pack</h3>
+                <p>Breathe cleaner air with our top oxygen-boosting plants.</p>
+                <a href="#" class="link-btn">Explore Set →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plant Care Guides -->
+    <section id="guides" class="card-section">
+        <h2>Plant Care Guides</h2>
+        <div class="card-container">
+            <div class="card text-card">
+                <h3><i class="fa-solid fa-droplet"></i> Watering 101</h3>
+                <p>Learn how to avoid overwatering and keep your roots healthy with simple moisture tests.</p>
+            </div>
+            <div class="card text-card">
+                <h3><i class="fa-solid fa-sun"></i> Sunlight Demystified</h3>
+                <p>Understand bright indirect light vs. low light to place your plants in optimal spots.</p>
+            </div>
+            <div class="card text-card">
+                <h3><i class="fa-solid fa-seedling"></i> Soil & Repotting</h3>
+                <p>Know when your plant is rootbound and how to select the ideal soil blend.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Blooming Oasis -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>About Blooming Oasis</h2>
+            <p>At Blooming Oasis, we believe that bringing greenery and bookish wisdom into your living space creates a serene sanctuary. We source healthy, sustainably grown houseplants paired with enriching reading materials to help your home thrive.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Blooming Oasis. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

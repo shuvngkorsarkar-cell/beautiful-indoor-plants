@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monstera Deliciosa - Blooming Oasis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="logo"><i class="fa-solid fa-leaf"></i> Blooming Oasis</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#" class="active">Store</a></li>
+                <li><a href="#tips">Plant Parent Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Product Container -->
+    <main class="product-container">
+        
+        <!-- Left Column: Video & Media Showcase -->
+        <div class="product-media">
+            <div class="main-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSxArieR6MMYC7mHFHuSGNFriAUoJbDWbdEsuY3TrWw&s=10" alt="Monstera Deliciosa" id="active-img">
+            </div>
+
+            <!-- 1. Monstera Growth & Care Video -->
+            <div class="video-section">
+                <h3><i class="fa-solid fa-play-circle"></i> Growth Stages & Care Routine</h3>
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/3WWur33_zL0" title="Monstera Growth & Care" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Product Specs & Options -->
+        <div class="product-details">
+            <span class="badge">Best Seller</span>
+            <h1>Monstera Deliciosa</h1>
+            <p class="subtitle">The Swiss Cheese Plant — Iconic & Bold</p>
+            <div class="price-tag">$<span id="total-price">29.99</span></div>
+
+            <!-- 2. Plant Care & Toxicity Specifications -->
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <i class="fa-solid fa-sun"></i>
+                    <div>
+                        <strong>Light</strong>
+                        <p>Bright, Indirect</p>
+                    </div>
+                </div>
+                <div class="spec-card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <strong>Watering</strong>
+                        <p>Every 1-2 Weeks</p>
+                    </div>
+                </div>
+                <div class="spec-card warning">
+                    <i class="fa-solid fa-paw"></i>
+                    <div>
+                        <strong>Toxicity</strong>
+                        <p>Toxic to Pets</p>
+                    </div>
+                </div>
+                <div class="spec-card">
+                    <i class="fa-solid fa-seedling"></i>
+                    <div>
+                        <strong>Repotting</strong>
+                        <p>Every 2 Years</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 & 4. Options & Add-ons Form -->
+            <form id="purchase-form" class="options-form">
+                
+                <!-- Plant Size Selection -->
+                <div class="option-group">
+                    <label><strong>Select Plant Size:</strong></label>
+                    <div class="radio-buttons">
+                        <label><input type="radio" name="size" value="19.99" data-size="Small (6&quot; Pot)"> Small ($19.99)</label>
+                        <label><input type="radio" name="size" value="29.99" data-size="Medium (8&quot; Pot)" checked> Medium ($29.99)</label>
+                        <label><input type="radio" name="size" value="45.99" data-size="Large (10&quot; Pot)"> Large ($45.99)</label>
+                    </div>
+                </div>
+
+                <!-- Pot & Stand Add-ons -->
+                <div class="option-group">
+                    <label><strong>Add Accessories (Optional):</strong></label>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" id="addon-pot" value="12.00">
+                            Terracotta Ceramic Pot (+$12.00)
+                        </label>
+                        <label>
+                            <input type="checkbox" id="addon-stand" value="15.00">
+                            Mid-Century Wooden Stand (+$15.00)
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 4. Add to Cart Action -->
+                <button type="submit" class="add-to-cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- 3. Plant Parent Tips & Reviews Section -->
+    <section id="tips" class="tips-section">
+        <h2><i class="fa-solid fa-users"></i> Plant Parent Tips & Experiences</h2>
+        <p>Share your care journey, photos, or tips with our plant community!</p>
+
+        <!-- Tip Submission Form -->
+        <div class="tip-form-container">
+            <form id="tip-form">
+                <input type="text" id="parent-name" placeholder="Your Name" required>
+                <textarea id="parent-tip" rows="3" placeholder="Share your care tips or experience with Monstera..." required></textarea>
+                <input type="url" id="parent-photo" placeholder="Photo URL (Optional)">
+                <button type="submit" class="submit-tip-btn">Post Tip</button>
+            </form>
+        </div>
+
+        <!-- Community Posts Feed -->
+        <div class="tips-grid" id="tips-feed">
+            <div class="tip-card">
+                <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=300" alt="User Plant">
+                <div class="tip-content">
+                    <h4>Sarah M.</h4>
+                    <p>"Misting the leaves twice a week really helped new fenestrations pop up fast!"</p>
+                </div>
+            </div>
+            <div class="tip-card">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=300" alt="User Plant">
+                <div class="tip-content">
+                    <h4>Rahim K.</h4>
+                    <p>"Keep it out of direct afternoon sun, or the leaves will scorch. Morning light is best."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Blooming Oasis. All rights reserved.</p>
+    </footer>
+
+    <script src="product-script.js"></script>
+</body>
+</html>
